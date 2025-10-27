@@ -1,0 +1,98 @@
+:root {
+    --petra-accent: #e0ae32;
+    --petra-accent-light: black;
+    --petra-medium: #707070; /*Muted text*/
+    --petra-light: white;
+    --petra-bg-gradient-start: #a0a0a0;
+    --petra-bg-gradient-end: #f8f8f8;
+}
+  
+body {
+    background: linear-gradient(100deg, var(--petra-bg-gradient-start), var(--petra-bg-gradient-end) 40%, var(--petra-bg-gradient-start) 100%);
+    color: black;
+}
+  
+.btn-petra {
+    background-color: var(--petra-accent);
+    color: #fff;
+    border: none;
+}
+
+.btn-petra:hover {
+    background-color: var(--petra-accent-light);
+    color: #fff;
+}
+  
+.badge-petra {
+    background: var(--petra-light);
+    color: black;
+    border: 1px solid var(--petra-medium);
+}
+  
+.card {
+    border-color: #e0e0e0;
+}
+  
+.section-pad {
+    padding: 4rem 0;
+}
+  
+.text-muted-rose {
+    color: var(--petra-medium);
+}
+  
+.navbar {
+    backdrop-filter: blur(6px);
+}
+  
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+  
+.hero-accent-1, .hero-accent-2 {
+    position: absolute;
+    filter: blur(12px);
+    opacity: .6;
+    z-index: -1;
+}
+
+.hero-accent-1 {
+    width: 120px;
+    height: 120px;
+    left: -30px;
+    bottom: -30px;
+    background: var(--petra-accent-light);
+    border-radius: 1rem;
+}
+
+.hero-accent-2 {
+    width: 120px;
+    height: 120px;
+    right: -30px;
+    top: -30px;
+    background: var(--petra-light);
+    border-radius: 50%;
+}
+  
+footer {
+    border-top: 1px solid #e0e0e0;
+}
+
+#tCarousel .carousel-control-prev,
+#tCarousel .carousel-control-next {
+  position: static;
+  width: auto;
+  height: auto;
+  background: none;
+  opacity: 1;
+  display: inline-block;
+}
+
+#tCarousel .carousel-control-prev-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%233a3b3c'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e");
+}
+
+#tCarousel .carousel-control-next-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%233a3b3c'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
